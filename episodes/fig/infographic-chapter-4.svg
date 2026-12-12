@@ -40,7 +40,7 @@
       <text x="201.0" y="454" font-size="16" font-weight="460" fill="#617988" text-anchor="middle">Reviewed graph and dictionary</text>
     </g>
     <g id="chapter-4-stage-2" aria-label="Salmon Data Package">
-      <rect x="436" y="178" width="328" height="284" rx="22" fill="white" stroke="#167EAB" stroke-width="3.4" />
+      <rect x="436" y="178" width="328" height="284" rx="22" fill="white" stroke="#167EAB" stroke-width="2.7" />
       <rect x="452" y="193" width="296" height="9" rx="5" fill="#EFF8FB" stroke="#EFF8FB" stroke-width="0" />
       <circle cx="600.0" cy="296" r="77" fill="#EFF8FB" stroke="none" stroke-width="0" />
       <g transform="translate(541,237) scale(0.98)" aria-label="package icon">
