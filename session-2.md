@@ -22,6 +22,14 @@ exercises: 35
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+::::::::::::::::::::::::::::::::::::::::::::::::: callout
+
+### You won't draw every dataset you publish
+
+Drawing the dataset is a learning step, not a new requirement for every data package. Once naming the entity, property and method behind a column becomes a habit, much of it happens in your head and the data dictionary carries the result. In a live workshop the facilitator draws on the board with the group, so nobody is left stuck at a blank page.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
 ## Start with three columns
 
 Open `raw_data/nuseds-fraser-coho-2023-2024.csv` from the [extracted workshop kit](index.html#download-and-open-the-workshop-kit). Use paper, a whiteboard or a drawing application, together with a spreadsheet or text editor.

@@ -16,7 +16,7 @@ The main risk is deferring to a tool or reference package when local scientific 
 
 Needs the pinned metasalmon 0.5.0 build, consistent paths and IDs, native review calls, and examples of recording decisions so they survive a rerun. Completes the human exercises before building the SDP. Success means preserving the 173×14 source values, connecting reviewed definitions to package metadata, and interpreting validation and the Test Node outcome accurately.
 
-The main risk is treating a passing check as domain approval. The reference remains a technical draft pending Bruno and Tom's review.
+The main risk is treating a passing check as domain approval. Bruno and Tom have reviewed the reference's scientific answer key; its review packet still lists the questions they left open.
 
 ## Python-capable data steward
 

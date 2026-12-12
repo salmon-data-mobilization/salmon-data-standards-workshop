@@ -1,11 +1,13 @@
 # Fraser Coho workshop model — scientific-review packet
 
-Status: draft prepared for Brett to share; not sent and not scientifically approved.
+Status: reviewed by Bruno and Tom; no changes requested.
 Prepared for: Bruno and Tom, with Brett coordinating the workshop revision.
 Requested review: when the co-authors can assess the complete draft; no fixed deadline.
-Reviewer:
-Review date:
-Review outcome:
+Reviewer: Bruno and Tom
+Review date: not recorded; Brett reported the completed review on 2026-12-11.
+Review outcome: answer key accepted as drafted; no changes requested. The
+questions under "Requested scientific input" were not answered in that report
+and remain open.
 
 ## The proposed teaching case
 
@@ -85,7 +87,7 @@ questions unresolved. Populate the fields below only after the review occurs.
 
 | Artifact/statement | Reviewer feedback | Evidence | Required change or retained question | Reviewer | Date |
 | --- | --- | --- | --- | --- | --- |
-| | | | | | |
+| Complete answer key listed under "Artifacts to review together" | No changes requested | Brett's report of the review, 2026-12-11 | None required; the requested scientific input questions remain open | Bruno and Tom | Not recorded (reported 2026-12-11) |
 
 Before treating this as an answer key, incorporate the actual review, keep the
 source and retrieval history, and identify which decisions were approved and
