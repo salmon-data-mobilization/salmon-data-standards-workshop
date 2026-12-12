@@ -1,6 +1,6 @@
-# Fraser Coho conceptual graph — draft for review
+# Fraser Coho conceptual graph — reviewed working example
 
-Status: draft working example; independent scientific review pending.
+Status: working example; reviewed by Bruno and Tom with no changes requested.
 
 This is a comparison aid for a learner-created diagram. It is not an approved
 ontology, a source-data product, or an assertion that every source record

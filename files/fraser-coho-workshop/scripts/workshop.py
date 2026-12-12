@@ -18,7 +18,9 @@ def check_preparation():
     review = Path("worksheets/peer-review.md").read_text()
     date_matches = re.findall(r"^Review date: (\d{4}-\d{2}-\d{2})$", review, re.M)
     if not re.search(r"^Completion: complete$", review, re.M) or not re.search(r"^Reviewer: \S", review, re.M) or len(date_matches) != 1:
-        raise ValueError("Chapter 3 peer review is pending. Record the real reviewer and Completion: complete.")
+        raise ValueError("Chapter 3 peer review is pending. Finish worksheets/peer-review.md "
+                         "(Completion: complete, Reviewer, Review date) before building, or, to continue "
+                         "from the supplied stage instead, copy checkpoints/draft-sdp/ as Chapter 4 describes.")
     datetime.date.fromisoformat(date_matches[0])
     # Mechanical shape checks never establish the quality of a human review.
     def sheet(name):
