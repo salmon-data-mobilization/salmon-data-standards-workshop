@@ -14,7 +14,8 @@ check_preparation <- function() {
   if (!any(grepl("^Completion: complete$", review)) ||
       !any(grepl("^Reviewer: \\S", review, perl = TRUE)) ||
       !any(grepl("^Review date: [0-9]{4}-[0-9]{2}-[0-9]{2}$", review))) {
-    stop("Chapter 3 peer review is pending. Record the real reviewer and Completion: complete.")
+    stop("Chapter 3 peer review is pending. Finish worksheets/peer-review.md (Completion: complete, Reviewer, Review date) before building, ",
+         "or, to continue from the supplied stage instead, copy checkpoints/draft-sdp/ as Chapter 4 describes.")
   }
   review_date <- sub("^Review date: ", "", review[grepl("^Review date: ", review)])
   if (length(review_date) != 1L || is.na(as.Date(review_date, format = "%Y-%m-%d"))) stop("Enter a valid review date as YYYY-MM-DD.")

@@ -15,9 +15,9 @@ individual metadata files, EML and their resource-map relationships.
 
 ## Completion steps for Brett and the facilitator
 
-1. Obtain Bruno and Tom's review through Brett and record corrections and
-   remaining questions in `reference/scientific-review-packet.md`. Do not
-   relabel an agent-authored technical selection as their approval.
+1. Done: Bruno and Tom reviewed the answer key and requested no changes,
+   recorded in `reference/scientific-review-packet.md`. Do not relabel an
+   agent-authored technical selection outside that packet as their approval.
 2. Resolve the independent SDP validator mismatch described in
    `validation/upstream-validator-issue.md`; rerun strict SDP, specification and
    EML checks on the exact revised package. Preserve the existing reference as

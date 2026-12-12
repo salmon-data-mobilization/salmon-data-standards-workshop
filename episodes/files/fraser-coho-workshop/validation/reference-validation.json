@@ -48,9 +48,11 @@
     "anonymous_catalog_verified": false
   },
   "scientific_review": {
-    "status": "pending",
+    "status": "reviewed_no_changes_requested",
     "reviewers": "Bruno and Tom, through Brett",
-    "approval_claimed": false
+    "reported_by_brett": "2026-12-11",
+    "scope": "scientific answer key in reference/; packet questions remain open",
+    "approval_claimed": true
   },
   "live_ai_rehearsal": "See ../ai/live-rehearsal-status.json: authentication blocked, no successful inference.",
   "production_deposit_performed": false,

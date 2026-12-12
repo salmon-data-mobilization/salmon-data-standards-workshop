@@ -8,7 +8,7 @@ Use the same **173-row, 14-column NuSEDS Fraser Coho 2023–2024 dataset** for t
 
 Show the three outcomes in Chapter 1: reusable data publication, shared-term contributions, and local semantic stewardship through vocabularies, ontologies, and bridges. Then return to the raw data. Participants should understand why definitions, context, and relationships matter before they encounter identifiers or automated suggestions. The kit supplies the dataset for everyone.
 
-The supplied reference package is a **technical draft pending Bruno and Tom's domain review**. Label it that way in handouts and demonstrations. Structural validation and a successful test upload are useful technical evidence; neither is an expert ruling about biological meanings.
+Bruno and Tom have **reviewed the supplied reference's scientific answer key and requested no changes**. The questions they left open stay listed in the review packet; say so in handouts and demonstrations. Structural validation and a successful test upload are useful technical evidence; neither is an expert ruling about biological meanings.
 
 ## Delivery formats
 
@@ -128,7 +128,7 @@ A fluent response, retrieval rank, or numerical score is not approval. Keep sour
 - One first-ranked candidate may be the only candidate. Read its definition and scope.
 - An empty review queue does not prove that all required metadata are filled.
 - Rerunning a build may replace generated edits. Preserve the worksheet and record accepted decisions in the script or review log.
-- A public Test Node object is a test publication, and the reference remains pending Bruno and Tom's review.
+- A public Test Node object is a test publication. Bruno and Tom's review covers the scientific answer key, not the catalog record.
 
 ## Maintaining the lesson
 

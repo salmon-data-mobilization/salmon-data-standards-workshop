@@ -2,7 +2,7 @@
 
 This **two-day, 12-hour workshop** follows one NuSEDS Fraser Coho 2023–2024 dataset from human interpretation through data publication and semantic stewardship. Day 1 is a six-hour beginner route to a Salmon Data Package and a KNB Test Node publication exercise. Day 2 is six hours of controlled-vocabulary construction, ontology modelling, bridge review, and shared-term contribution. Everyone uses the included `nuseds-fraser-coho-2023-2024.csv`: **173 rows and 14 columns**. No personal dataset is needed.
 
-Participants first draw how observations, results, populations, methods, and units relate. They write and peer-review a data dictionary before asking software to suggest mappings. They then compare human decisions with recorded AI outputs, document code meanings and gaps, and inspect validation, EML, and a test catalog record. The reference package is a technical draft pending Bruno and Tom's domain review; a passing software check does not supply that review.
+Participants first draw how observations, results, populations, methods, and units relate. They write and peer-review a data dictionary before asking software to suggest mappings. They then compare human decisions with recorded AI outputs, document code meanings and gaps, and inspect validation, EML, and a test catalog record. Bruno and Tom have reviewed the reference's scientific answer key and requested no changes; a passing software check does not supply that review.
 
 Day 2 returns to the human model and produces actual draft SKOS, OWL, mapping, and request artifacts. Organization-owned meanings and shared concepts remain distinct; a teaching namespace does not establish authority or a public vocabulary release. The curriculum supports three related outcomes: reusable data publication, contributions to shared terminology, and local terminology connected through explicit bridges.
 
@@ -52,7 +52,7 @@ The lesson pins R `metasalmon` to **v0.5.0** and Python `metasalmonpy` to **v0.4
 
 The human–AI comparison is required, using supplied recorded outputs. Live AI calls are optional. Participants need no AI account, API key, purchased credits, or catalog account to complete the workshop. Optional OpenRouter practice uses a free model with no paid fallback; optional Ollama practice can use a local model.
 
-Catalog work uses a separately authorized **KNB Test Node** teaching record under Brett's identity. It does not authorize a production deposit or imply Bruno and Tom have reviewed the scientific meanings. See the [teaching-record status](learners/reference.md#teaching-record) before presenting a live result.
+Catalog work uses a separately authorized **KNB Test Node** teaching record under Brett's identity. It does not authorize a production deposit, and the catalog record is not itself evidence of scientific review. See the [teaching-record status](learners/reference.md#teaching-record) before presenting a live result.
 
 ## Repository maintenance
 
