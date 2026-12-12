@@ -22,6 +22,8 @@ exercises: 35
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+![Chapter 2 at a glance.](fig/infographic-chapter-2.svg){alt="Three steps, left to right. 1, Spawner estimate: what is being counted? 2, Relationships: population, method, place. 3, Working diagram: show knowns and unknowns. Summary: Draw relationships before choosing tools or terminology."}
+
 ::::::::::::::::::::::::::::::::::::::::::::::::: callout
 
 ### You won't draw every dataset you publish
