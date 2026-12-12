@@ -1,11 +1,8 @@
-# This template CITATION.cff file was generated with cffinit.
-# Visit https://bit.ly/cffinit to replace its contents
-# with information about your lesson.
-# Remember to update this file periodically, 
+# Remember to update this file periodically,
 # ensuring that the author list and other fields remain accurate.
 
 cff-version: 1.2.0
-title: FIXME
+title: Salmon Data Integration Workshop
 message: >-
   Please cite this lesson using the information in this file
   when you refer to it in publications, and/or if you
@@ -13,10 +10,37 @@ message: >-
   training material.
 type: dataset
 authors:
-  - given-names: FIXME
-    family-names: FIXME
+  - given-names: Brett
+    family-names: Johnson
+    affiliation: Pacific Salmon Commission
+    orcid: https://orcid.org/0000-0001-9317-0364
+  - given-names: Melissa K.
+    family-names: Morrison
+  - given-names: Graeme
+    family-names: Diack
+    affiliation: Missing Salmon Alliance; The Atlantic Salmon Trust
+  - name: Research Data Alliance Salmon Ontology Development Working Group
 abstract: >-
-  FIXME Replace this with a short abstract describing the
-  lesson, e.g. its target audience and main intended
-  learning objectives.
+  This two-day, 12-hour workshop follows one NuSEDS Fraser Coho 2023–2024
+  dataset from human interpretation through data publication and semantic
+  stewardship. Day 1 is a beginner route to a Salmon Data Package and a KNB
+  Test Node publication exercise. Day 2 builds a SKOS controlled vocabulary,
+  an OWL model, bridges to shared ontology terms and term requests, and
+  keeps organization-owned meanings distinct from shared concepts.
+repository-code: https://github.com/salmon-data-mobilization/salmon-data-standards-workshop
+url: https://salmon-data-mobilization.github.io/salmon-data-standards-workshop/
+keywords:
+  - salmon
+  - data package
+  - metadata
+  - Frictionless Data
+  - EML
+  - DataONE
+  - KNB
+  - metasalmon
+  - metasalmonpy
+  - R
+  - Python
+  - SKOS
+  - I-ADOPT
 license: CC-BY-4.0

@@ -40,7 +40,7 @@ Do not fill a fictional reviewer name to bypass preparation.
 | --- | --- |
 | `raw_data/` | Immutable source slice, original starter dictionary, current official dictionary, acquisition and derivation evidence. |
 | `worksheets/` | Learner graph tables, interpretation dictionary, decomposition and peer review. |
-| `reference/` | Working examples, editable conceptual diagram and scientific review packet. These are drafts awaiting Bruno and Tom. |
+| `reference/` | Working examples, editable conceptual diagram and scientific review packet. Bruno and Tom have reviewed them and requested no changes. |
 | `scripts/` | Pinned R/Python learner workflows, with preparation and source checks. |
 | `checkpoints/draft-sdp/` | Structure and working descriptions; no accepted semantic IRIs. |
 | `checkpoints/seeded-sdp/` | Same draft plus real saved deterministic candidates; no AI calls or applied decisions. |
@@ -56,8 +56,9 @@ working examples. Do not treat a supplied example as your team's peer review.
 
 ## What has and has not been reviewed
 
-The scientific answer key is **not yet reviewed by Bruno and Tom**. Their
-decisions must come through Brett and be recorded in the review packet. Source
+Bruno and Tom have **reviewed the scientific answer key and requested no
+changes**. Brett reported the review on 2026-12-11, and it is recorded in the
+review packet. The packet's open questions were not answered and stay open. Source
 wording, working interpretations, technical mapping selections and independent
 scientific approval are different records.
 

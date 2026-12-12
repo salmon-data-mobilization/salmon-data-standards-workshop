@@ -6,7 +6,7 @@ Assessment revision: 2, reassessed at 2026-09-08 17:22:03 UTC.
 Author: the Codex assistant preparing these workshop materials in this task.
 Provider/model metadata: no verified underlying model identifier is recorded.
 Native metasalmon/metasalmonpy request: not performed for this recording.
-Human scientific approval: pending; none is claimed.
+Human scientific approval: none is claimed for this AI assessment. Bruno and Tom later reviewed the answer key; see `reference/scientific-review-packet.md`.
 
 This document is my assessment of the source and draft working artifacts listed
 below. It was written in the workshop-authoring conversation. It is **not** a
@@ -84,8 +84,8 @@ this new dictionary, conceptual graph or publication decision.
 The current official dictionary was retrieved on 2026-09-08 and may postdate
 the 2025 workbook used for the slice. Its wording is useful evidence, but review
 should preserve that timing and seek historical/source-specific clarification
-where it affects the intended interpretation. Bruno and Tom have not yet
-approved this teaching model in the supplied records.
+where it affects the intended interpretation. Bruno and Tom later reviewed
+the answer key and requested no changes; that review is recorded separately.
 
 ## Candidate propositions for learners
 

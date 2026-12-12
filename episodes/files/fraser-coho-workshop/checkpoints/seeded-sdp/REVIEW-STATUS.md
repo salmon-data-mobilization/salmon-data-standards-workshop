@@ -1,6 +1,6 @@
 # Working reference status
 
 This facilitator-prepared example is an agent-authored technical draft.
-Bruno and Tom have not reviewed or approved its scientific interpretations.
+Bruno and Tom reviewed its scientific interpretations and requested no changes.
 Passing structural validation does not establish that approval.
-Use the separate scientific-review packet to record their actual decisions.
+Their review, and the questions they left open, are recorded in the scientific-review packet.

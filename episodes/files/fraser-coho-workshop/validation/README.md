@@ -6,7 +6,7 @@ scientific/publication acceptance criteria are **not all complete**.
 | Check | Observed outcome |
 | --- | --- |
 | Fixed source and package checkpoints | All retain 173 rows, 14 columns, 164 population–year pairs and the original CSV bytes. |
-| Human artifacts | Complete working graph/dictionary/decomposition examples and blank learner review forms supplied. Bruno and Tom's scientific review is pending. |
+| Human artifacts | Complete working graph/dictionary/decomposition examples and blank learner review forms supplied. Bruno and Tom reviewed them and requested no changes. |
 | R learner build and review validation | Passed using metasalmon v0.5.0, exact tag `af84689df5d6365c1abaa49f8cd9012cbe8494c5`, R 4.5.2. |
 | Python learner build and review validation | Passed using exact metasalmonpy v0.4.0 tagged source, Python 3.14 and pandas 3.0.5. |
 | Preparation and overwrite guards | Passed isolated negative/positive checks in both lanes; mechanical fixtures did not claim human approval. |
@@ -44,7 +44,7 @@ maintainer utilities. Learner scripts run from the extracted kit instead.
 Use the independent specification validator command in its issue draft and
 retain its actual failure until an upstream fix is validated.
 
-Before delivery, obtain the scientific review through Brett, resolve that
+Bruno and Tom's scientific review is recorded. Before delivery, resolve that
 validator defect, rehearse the free provider with working access and verify the
 separate public Test Node record anonymously. Then update status from the
 actual evidence. There is no fixed September completion deadline.

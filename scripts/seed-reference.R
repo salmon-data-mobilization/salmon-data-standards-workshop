@@ -28,7 +28,7 @@ writeLines(c("# Candidate checkpoint", "",
   "real deterministic retrieval evidence, without applying it or calling AI.",
   "Retrieval can inherit misleading query text, including a natural-origin",
   "constraint from the field name. Review it against the human source model.",
-  "Scientific review of the reference interpretation remains pending."
+  "Bruno and Tom have reviewed the reference interpretation; see the review packet."
 ), file.path(path, "STAGE.md"))
 queue <- review_semantics(path, columns = unique(suggestions$column_name))
 print(queue)
