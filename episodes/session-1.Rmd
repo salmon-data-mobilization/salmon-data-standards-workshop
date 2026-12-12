@@ -21,6 +21,16 @@ exercises: 15
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+## Which of these is you?
+
+Most people come to this workshop with one of three jobs. Find yours. Each gets a repeatable process, shared standards and tools that handle the routine parts.
+
+- **A biologist combining two datasets.** You have two tables that look comparable and a question that needs both. You will leave with a repeatable way to record what each column means, so the combined table rests on stated assumptions and your next integration starts from your notes, not from scratch.
+- **A data manager putting FAIR into practice.** Your organization has committed to [FAIR](glossary.html#fair) data, and you need a process that staff will actually follow. You will leave with one documented workflow, from data dictionary to published package, that you can adapt and teach.
+- **A researcher publishing a dataset.** A journal or funder wants your data published in a reusable form. You will leave with a package and catalog metadata that let others find, understand and cite your data without emailing you.
+
+The aim is less work later, not more work now. We start with one concrete question: here are two datasets, can we combine them? The rest of the workshop answers it.
+
 ## I've got data. Why is reuse still so hard? {#framing-the-challenge}
 
 ### A typical research project: reuse data to answer a question
