@@ -408,13 +408,13 @@
     },
     {
       "path": "scripts/workshop.R",
-      "bytes": 9135,
-      "sha256": "bbad84b611160e63934df3c1c7c1b0814ed97d737dabd84f326f0e2ebf793aaf"
+      "bytes": 9294,
+      "sha256": "e07ce425cb141232aceebd741dcfdfa9c09c402e52a6e70257e949bd50f4694d"
     },
     {
       "path": "scripts/workshop.py",
-      "bytes": 7455,
-      "sha256": "7c63ca0670bade8c1c70eb7453970fae4f7f3e6692c518a3629d0a59c01b7c69"
+      "bytes": 7657,
+      "sha256": "4c829b30011d4bb959ef837875a24bcccbe9078e9960125b421cc380d8bbb8c3"
     },
     {
       "path": "semantic-lab/README.html",
