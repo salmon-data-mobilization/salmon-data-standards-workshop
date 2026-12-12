@@ -32,7 +32,7 @@ Get the [complete workshop kit][workshop-kit]. Its README locates the source not
 | --- | --- | --- |
 | `draft-sdp` | Inspect the package structure and initial metadata. | Complete descriptions or accepted mappings. |
 | `seeded-sdp` | Inspect candidate evidence and practise review. | That the first-ranked suggestion is correct. |
-| `reference-sdp` | Compare a documented technical draft and follow the validation/export workflow. | Domain approval from Bruno or Tom. |
+| `reference-sdp` | Compare a documented, reviewed reference and follow the validation/export workflow. | Approval of your own team's answers. |
 
 All three checkpoints describe the same source rows and values. Preserve your own worksheet and review decisions before opening a supplied checkpoint. Keep candidate retrieval, human decisions, and technical validation as separate evidence.
 
@@ -42,7 +42,7 @@ All three checkpoints describe the same source rows and values. Preserve your ow
 
 The planned teaching deposit uses the **KNB Test Node** to demonstrate discovery, downloads and metadata. Test services are independent of production services and do not provide the same durability commitment as a production archive.
 
-The reference package remains a **technical draft pending Bruno and Tom's domain review**. A resolvable catalog link, schema-valid EML, or passing package check does not change that status. Consult the supplied provenance and review notes before reusing its interpretations.
+Bruno and Tom have **reviewed the reference's scientific answer key and requested no changes**. A resolvable catalog link, schema-valid EML, or passing package check is separate technical evidence, not that review. Consult the supplied provenance and review notes before reusing its interpretations.
 
 ## Software functions and lane boundaries
 

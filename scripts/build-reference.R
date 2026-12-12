@@ -1,7 +1,8 @@
 # Facilitator artifact preparation, not a learner shortcut past peer review.
 # Run: Rscript --vanilla scripts/build-reference.R <new-output-directory>
-# Produces a technically validated working example. It does not claim Bruno or
-# Tom reviewed it, contact a catalog, or enable an LLM.
+# Produces a technically validated working example. Bruno and Tom's review of
+# the answer key is recorded separately; this script does not contact a catalog
+# or enable an LLM.
 library(metasalmon)
 library(readr)
 library(dplyr)
@@ -27,9 +28,9 @@ write_workshop_package(pkg, destination, overwrite = TRUE)
 writeLines(c(
   "# Working reference status", "",
   "This facilitator-prepared example is an agent-authored technical draft.",
-  "Bruno and Tom have not reviewed or approved its scientific interpretations.",
+  "Bruno and Tom reviewed its scientific interpretations and requested no changes.",
   "Passing structural validation does not establish that approval.",
-  "Use the separate scientific-review packet to record their actual decisions."
+  "Their review, and the questions they left open, are recorded in the scientific-review packet."
 ), file.path(destination, "REVIEW-STATUS.md"))
 writeLines(c("# Draft checkpoint", "",
   "Unchanged source data plus working descriptions and supplied technical type/role bindings.",

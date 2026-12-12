@@ -183,4 +183,4 @@ if args.site:
         print("WARNING: bundled Varnish theme asset is missing: " + warning)
     check(not errors, "Rendered links failed:\n" + "\n".join(sorted(errors)))
 print("PASS: workshop source, checkpoints, human artifacts, two 360-minute routes (720 total), test plan, ZIP" + (" and rendered links" if args.site else ""))
-print("Separate acceptance remains pending: scientific review, independent SDP validator fix, free API rehearsal and anonymous live test-catalog verification.")
+print("Separate acceptance remains pending: independent SDP validator fix, free API rehearsal and anonymous live test-catalog verification.")
